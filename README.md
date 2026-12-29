@@ -1,17 +1,22 @@
 ```markdown
 <div align="center">
 
-<img src="./assets/banner.png" width="100%" alt="Ali Ahmadi - Frontend Developer, WordPress Developer & Website Security"/>
+<img src="./assets/banner.png" width="100%" alt="Ali Ahmadi - Frontend Developer"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00E99A&center=true&vCenter=true&width=750&lines=Frontend+Developer;WordPress+Developer;Website+Security+Specialist;Building+Modern+Web+Experiences;Creating+Secure+Websites" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00E99A&center=true&vCenter=true&width=750&lines=Frontend+Developer;WordPress+Developer;Website+Hacking+%26+Security;Python+Developer;PHP+Developer" />
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/FRONTEND_DEVELOPER-00E99A?style=for-the-badge&logo=html5&logoColor=black"/>
-<img src="https://img.shields.io/badge/WORDPRESS_DEVELOPER-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
+<img src="https://img.shields.io/badge/WORDPRESS-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
 <img src="https://img.shields.io/badge/WEBSITE_SECURITY-111827?style=for-the-badge&logo=letsencrypt&logoColor=00E99A"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
 
 <br/><br/>
 
@@ -22,53 +27,47 @@
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=WHO%20AM%20I%3F&fontSize=35&fontColor=00E99A&animation=fadeIn" width="100%"/>
-
-</div>
-
 ## `whoami` — About Me
 
-Hi, I'm **Ali Ahmadi**, a passionate Frontend Developer and WordPress Developer with a strong interest in Website Security.
+Hi, I'm **Ali Ahmadi**, a developer passionate about building modern websites, developing WordPress solutions and exploring website security.
 
-I focus on creating modern, responsive and user-friendly websites while paying close attention to performance, functionality and security.
+I work with frontend technologies, Python and PHP to create functional, responsive and secure web applications.
 
-### My Main Specializations
+### My Specializations
 
 - Frontend Development
-- WordPress Website Development
-- Website Design and Customization
-- Website Security and Protection
-- Responsive Web Design
-- Website Performance Optimization
-- Secure Coding Practices
+- WordPress Development
+- Website Hacking & Security
+- Python Programming
+- PHP Development
+- Website Vulnerability Analysis
+- Secure Web Development
 
-**My Philosophy:** Design beautifully. Develop intelligently. Protect securely.
+**My Philosophy:** Code Smart. Build Modern. Think Secure.
 
 ---
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=TECHNOLOGIES&fontSize=32&fontColor=00E99A&animation=fadeIn" width="100%"/>
-
-</div>
 
 ## `TECH_STACK` — Technologies & Tools
 
 ### Frontend Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,python,php&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
 </p>
 
-### WordPress & Database
+### WordPress Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=wordpress,mysql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=wordpress,php,mysql&theme=dark"/>
 </p>
 
-### Development Environment
+### Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,php&theme=dark"/>
+</p>
+
+### Development Tools
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
@@ -76,42 +75,28 @@ I focus on creating modern, responsive and user-friendly websites while paying c
 
 ---
 
-<div align="center">
+## `CYBERSECURITY` — Website Hacking & Security
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=WEBSITE%20SECURITY&fontSize=30&fontColor=00E99A&animation=fadeIn" width="100%"/>
-
-</div>
-
-## `CYBERSECURITY` — Website Security
-
-I am interested in improving website security and understanding how to identify, analyze and prevent vulnerabilities.
+<p align="center">
+<img src="https://img.shields.io/badge/WEB_HACKING-111827?style=for-the-badge&logo=kalilinux&logoColor=00E99A"/>
+<img src="https://img.shields.io/badge/WEBSITE_SECURITY-00E99A?style=for-the-badge&logo=letsencrypt&logoColor=black"/>
+<img src="https://img.shields.io/badge/OWASP-00549E?style=for-the-badge&logo=owasp&logoColor=white"/>
+<img src="https://img.shields.io/badge/SECURE_CODING-00A8E8?style=for-the-badge&logo=codefactor&logoColor=white"/>
+</p>
 
 ### Security Interests
 
-<p align="center">
-<img src="https://img.shields.io/badge/WEBSITE_SECURITY-00E99A?style=for-the-badge&logo=letsencrypt&logoColor=black"/>
-<img src="https://img.shields.io/badge/OWASP-00549E?style=for-the-badge&logo=owasp&logoColor=white"/>
-<img src="https://img.shields.io/badge/SECURE_CODING-111827?style=for-the-badge&logo=codefactor&logoColor=00E99A"/>
-<img src="https://img.shields.io/badge/ETHICAL_HACKING-00A8E8?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-</p>
-
+- Website Security
 - WordPress Security
-- Web Application Security
+- Ethical Hacking
 - OWASP Top 10
 - Website Vulnerability Assessment
-- Authentication and Authorization
-- Secure Website Configuration
-- Website Protection and Hardening
+- Web Application Protection
+- Secure Coding Practices
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=GITHUB%20ACTIVITY&fontSize=32&fontColor=00E99A&animation=fadeIn" width="100%"/>
-
-</div>
-
-## `GITHUB_STATS` — My Development Activity
+## `GITHUB_STATS` — My Activity
 
 <div align="center">
 
@@ -131,15 +116,7 @@ I am interested in improving website security and understanding how to identify,
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=MY%20PROJECTS&fontSize=32&fontColor=00E99A&animation=fadeIn" width="100%"/>
-
-</div>
-
-## `FEATURED_PROJECTS` — Selected Work
-
-Explore my repositories and discover my latest development projects.
+## `PROJECTS` — Featured Work
 
 <div align="center">
 
@@ -151,13 +128,7 @@ Explore my repositories and discover my latest development projects.
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=LET'S%20CONNECT&fontSize=32&fontColor=00E99A&animation=fadeIn" width="100%"/>
-
-</div>
-
-## `CONNECT` — Contact Me
+## `CONNECT` — Let's Connect
 
 <div align="center">
 
@@ -171,11 +142,11 @@ Explore my repositories and discover my latest development projects.
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00E99A&center=true&vCenter=true&width=600&lines=BUILD+%7C+CREATE+%7C+PROTECT;Frontend+%7C+WordPress+%7C+Security" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&color=00E99A&center=true&vCenter=true&width=650&lines=BUILD+%7C+CODE+%7C+PROTECT;Frontend+%7C+WordPress+%7C+Python+%7C+PHP" />
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E99A,50:0B3D2E,100:050816&height=120&section=footer&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E99A,50:0B3D2E,100:050816&height=120&section=footer"/>
 
 </div>
 ```
